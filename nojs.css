@@ -1,0 +1,15 @@
+/* Solo se carga sin JavaScript (desde <noscript>): menú visible y navegable,
+   y todo el contenido en flujo normal (sin pin, sin estados ocultos). */
+.nav-toggle { display: none !important; }
+.header-inner { flex-wrap: wrap; }
+.site-nav {
+  position: static; display: block; border: 0; padding: 0 0 1rem; max-height: none; width: 100%;
+  background: none; box-shadow: none; border-radius: 0; -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+.hero-title, .solution, .plan, .phase, .reveal { opacity: 1 !important; transform: none !important; }
+.sol-progress { display: none !important; }
+.process-line-fill { transform: none !important; }
+@media (min-width: 960px) {
+  .header-inner { flex-wrap: nowrap; }
+  .site-nav { width: auto; padding: 0; }
+}
